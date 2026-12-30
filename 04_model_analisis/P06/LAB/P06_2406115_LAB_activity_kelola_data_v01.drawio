@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net" version="24.7.0">
+  <diagram name="LAB-UC02 Kelola Data" id="lab-uc02">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool" value="Activity Diagram: LAB-UC02 Kelola Data Peralatan (UC08, UC09, UC10)" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=25;horizontalStack=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="900" height="960" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Petugas Laboratorium" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry y="25" width="420" height="935" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane1">
+          <mxGeometry x="195" y="35" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="Membuka fungsi Kelola Data Peralatan" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="110" y="85" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Memilih bentuk pengelolaan (tambah, ubah, atau hapus)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="100" y="160" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tmb" value="Mengisi data peralatan baru (dari LAB-UC08)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="320" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ubh1" value="Memilih data peralatan yang akan diubah (dari LAB-UC09)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="400" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ubh2" value="Mengubah data peralatan (dari LAB-UC09)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="510" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="a_hps1" value="Memilih data peralatan yang akan dihapus (dari LAB-UC10)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="220" y="400" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a_hps2" value="Mengonfirmasi penghapusan (dari LAB-UC10)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="220" y="580" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sv" value="Menyimpan perubahan" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="120" y="760" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Sistem" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry x="420" y="25" width="480" height="935" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Menampilkan daftar data peralatan" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="130" y="85" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Bentuk pengelolaan?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="170" y="220" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="s_tmb" value="Menampilkan formulir data peralatan baru" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="20" y="320" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s_ubh" value="Menampilkan data peralatan saat ini" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="20" y="400" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="d_ubh" value="Ditemukan?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="55" y="465" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s_ubh_err" value="Menampilkan pesan data peralatan tidak ditemukan" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="20" y="545" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s_hps" value="Memeriksa tidak sedang dipinjam dan tidak ada pengajuan aktif" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="250" y="400" width="200" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="d_hps" value="Syarat terpenuhi?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="290" y="475" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s_hps_err" value="Menolak penghapusan dan pesan peralatan masih terpakai" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="250" y="555" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="215" y="635" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s_chk" value="Memeriksa kelengkapan dan keabsahan data" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="130" y="695" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="d_valid" value="Data lengkap &amp; sah?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="175" y="755" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s_err" value="Menolak penyimpanan dan pesan kesalahan data" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="275" y="830" width="185" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s_ok" value="Menyimpan perubahan dan menampilkan konfirmasi" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="40" y="830" width="210" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane2">
+          <mxGeometry x="225" y="895" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" source="start" target="a1" parent="lane1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1" source="a1" target="a2" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" source="a2" target="a3" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" edge="1" source="a3" target="d1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="et1" value="[tambah]" edge="1" source="d1" target="s_tmb" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="et2" edge="1" source="s_tmb" target="a_tmb" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="et3" edge="1" source="a_tmb" target="m1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu1" value="[ubah]" edge="1" source="d1" target="a_ubh1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu2" edge="1" source="a_ubh1" target="s_ubh" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu3" edge="1" source="s_ubh" target="d_ubh" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu4" value="[ditemukan]" edge="1" source="d_ubh" target="a_ubh2" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu5" value="[tidak ditemukan]" edge="1" source="d_ubh" target="s_ubh_err" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu6" edge="1" source="a_ubh2" target="m1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu7" edge="1" source="s_ubh_err" target="end" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh1" value="[hapus]" edge="1" source="d1" target="a_hps1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh2" edge="1" source="a_hps1" target="s_hps" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh3" edge="1" source="s_hps" target="d_hps" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh4" value="[terpenuhi]" edge="1" source="d_hps" target="a_hps2" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh5" value="[tidak terpenuhi]" edge="1" source="d_hps" target="s_hps_err" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh6" edge="1" source="a_hps2" target="m1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eh7" edge="1" source="s_hps_err" target="end" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em1" edge="1" source="m1" target="s_chk" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em2" edge="1" source="s_chk" target="d_valid" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em3" value="[lengkap dan sah]" edge="1" source="d_valid" target="a_sv" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em4" edge="1" source="a_sv" target="s_ok" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em5" value="[tidak lengkap/tidak sah]" edge="1" source="d_valid" target="s_err" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em6" edge="1" source="s_ok" target="end" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="em7" edge="1" source="s_err" target="end" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
