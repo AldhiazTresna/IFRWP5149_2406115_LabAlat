@@ -6,10 +6,8 @@
 - Kasus: Laboratorium Kampus (LAB)
 - NIM: 2406115
 - Versi: v01
-- Generalization yang digunakan:
   - Aktor: Mahasiswa dan Dosen -> Peminjam
   - Use Case: Tambah Data Peralatan, Ubah Data Peralatan, dan Hapus Data Peralatan -> Kelola Data Peralatan
-- Collaboration yang digunakan:
   - LAB-CO01: Ajukan Peminjaman
   - LAB-CO02: Catat Pengembalian Peralatan
 - Sumber kebutuhan baru: LAB-R07 s.d. LAB-R11
@@ -17,7 +15,7 @@
 ## Skenario
 Selain mahasiswa, dosen juga meminjam peralatan laboratorium untuk kegiatan praktikum dan penelitian. Mahasiswa dan dosen sama-sama dapat melihat ketersediaan peralatan dan mengajukan peminjaman. Petugas laboratorium mengelola data peralatan: menambah peralatan baru, mengubah data peralatan, dan menghapus data peralatan yang tidak lagi dipakai. Setelah peminjaman disetujui dan alat diambil, petugas mencatat pengembalian peralatan. Pada saat mencatat pengembalian, petugas memeriksa dan mencatat kondisi peralatan. Dua use case utama pada potongan model ini, Ajukan Peminjaman dan Catat Pengembalian Peralatan, ditunjukkan realisasinya oleh collaboration yang bersesuaian.
 
-Seluruh fungsi Pertemuan 3 tetap berlaku dan tetap digambar: pemeriksaan ketersediaan di dalam pengajuan, pencetakan bukti pengajuan oleh mahasiswa, proses keputusan peminjaman oleh petugas, dan laporan peminjaman untuk kepala laboratorium.
+Seluruh fungsi Pertemuan 3 tetap berlaku dan tetap digambar: pemeriksaan ketersediaan di dalam pengajuan,, proses keputusan peminjaman oleh petugas, dan laporan peminjaman untuk kepala laboratorium.
 
 ## Daftar Kebutuhan
 | ID | Kebutuhan |
@@ -26,7 +24,7 @@ Seluruh fungsi Pertemuan 3 tetap berlaku dan tetap digambar: pemeriksaan keterse
 | LAB-R07 | Mahasiswa dan Dosen, sebagai Peminjam, dapat melihat ketersediaan peralatan dan mengajukan peminjaman. |
 | LAB-R08 | Petugas laboratorium mengelola data peralatan dalam tiga bentuk khusus: tambah, ubah, dan hapus data peralatan. |
 | LAB-R09 | Petugas laboratorium dapat mencatat pengembalian peralatan untuk peminjaman yang berstatus Dipinjam. |
-| LAB-R10 | Sistem memeriksa dan mencatat kondisi peralatan sebagai bagian dari pencatatan pengembalian. |
+. |
 | LAB-R11 | Model menunjukkan collaboration yang merealisasikan Ajukan Peminjaman dan Catat Pengembalian Peralatan. |
 
 ## Batas Sistem dan Aturan

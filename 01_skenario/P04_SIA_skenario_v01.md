@@ -4,7 +4,7 @@
 | Aktor | Kedudukan | Tujuan terhadap Sistem |
 | :--- | :--- | :--- |
 | Civitas Akademika | Umum (general), baru pada P04 | Peran umum bagi pengguna akademik yang mewariskan fungsi melihat kalender akademik kepada Mahasiswa dan Dosen. |
-| Mahasiswa | Khusus dari Civitas Akademika, tetap | Melihat kalender akademik (diwarisi), melihat jadwal kuliah, mengajukan KRS, mengunduh bukti pengajuan KRS, dan melihat KHS. |
+| Mahasiswa | Khusus dari Civitas Akademika, tetap | Melihat kalender akademik (diwarisi), melihat jadwal kuliah, mengajukan KRS,, dan melihat KHS. |
 | Dosen | Khusus dari Civitas Akademika, baru pada P04 | Melihat kalender akademik (diwarisi) dan menginput nilai mata kuliah yang diampunya. |
 | Admin Akademik | Tetap | Mengelola jadwal kuliah dan mengelola data mahasiswa (tambah, ubah, hapus). |
 | Dosen Wali | Tetap dari P03 | Memproses keputusan KRS mahasiswa. |
@@ -16,7 +16,7 @@
 | SIA-UC02 | Kelola Jadwal Kuliah | Admin Akademik | SIA-R02 | Tetap (P02) |
 | SIA-UC03 | Ajukan KRS | Mahasiswa | SIA-R03 | Tetap (P03) |
 | SIA-UC04 | Validasi KRS | - (`<<include>>` dari SIA-UC03) | SIA-R04 | Tetap (P03) |
-| SIA-UC05 | Unduh Bukti Pengajuan KRS | Mahasiswa (`<<extend>>` ke SIA-UC03) | SIA-R05 | Tetap (P03) |
+ | SIA-R05 | Tetap (P03) |
 | SIA-UC06 | Proses Keputusan KRS | Dosen Wali | SIA-R06 | Tetap (P03) |
 | SIA-UC07 | Lihat Kalender Akademik | Civitas Akademika | SIA-R07 | Baru (P04) |
 | SIA-UC08 | Input Nilai Mata Kuliah | Dosen | SIA-R08 | Baru (P04) |
@@ -33,7 +33,6 @@
 
 ## 4. Keputusan Generalization Use Case
 - Use case umum: **SIA-UC10 Kelola Data Mahasiswa**.
-- Use case khusus dan perilaku pembeda:
   - **SIA-UC11 Tambah Data Mahasiswa:** Menghasilkan data mahasiswa baru yang tersimpan di sistem.
   - **SIA-UC12 Ubah Data Mahasiswa:** Menghasilkan data mahasiswa yang sudah ada menjadi terbarui.
   - **SIA-UC13 Hapus Data Mahasiswa:** Menghasilkan data mahasiswa yang terhapus dengan syarat tidak memiliki data akademik aktif.
@@ -60,7 +59,7 @@
 **Alur Utama:**
 1. Dosen memilih mata kuliah yang diampu.
 2. Sistem menampilkan daftar mahasiswa peserta mata kuliah.
-3. Dosen memasukkan nilai akhir mahasiswa dalam rentang yang sah.
+3..
 4. Dosen menyimpan nilai.
 5. Sistem memvalidasi rentang nilai dan menyimpan nilai tersebut.
 6. Sistem menampilkan konfirmasi penyimpanan berhasil.

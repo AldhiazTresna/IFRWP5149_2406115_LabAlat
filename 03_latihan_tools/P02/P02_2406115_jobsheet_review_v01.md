@@ -1,5 +1,4 @@
-﻿# Review dan Perbaikan Notasi UML - Pertemuan 2
-Nama: Aldhiaz Tresna Lugina A
+﻿Nama: Aldhiaz Tresna Lugina A
 NIM : 2406115
 
 ## Tabel Temuan dan Perbaikan (Kasus SIA)
@@ -10,7 +9,6 @@ NIM : 2406115
 | 3 | Aktor Mahasiswa dihubungkan dengan Kelola jadwal kuliah | Hubungkan Mahasiswa ke Lihat jadwal kuliah, dan Admin akademik ke Kelola jadwal kuliah | Sesuai skenario SIA-R01 dan SIA-R02, mahasiswa tidak berwenang mengelola jadwal |
 | 4 | Judul diagram menggunakan judul sistem laboratorium | Ganti judul menjadi Sistem Informasi Akademik | Menjaga konsistensi identitas artefak agar tidak tertukar |
 
-## Jawaban Pertanyaan Review
 1. **Mengapa garis asosiasi bukan alur proses?**
    Garis asosiasi tanpa anak panah pada Use Case Diagram hanya menunjukkan partisipasi atau hubungan interaksi antara aktor dan fungsi yang dapat diakses, bukan urutan langkah waktu atau alur kerja.
 

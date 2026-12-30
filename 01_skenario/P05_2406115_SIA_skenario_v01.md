@@ -42,7 +42,7 @@
 | **Nama use case** | SIA-UC08 Input Nilai Mata Kuliah |
 | **Aktor** | Dosen |
 | **Tujuan** | Nilai akhir mahasiswa pada mata kuliah yang diampu dosen tercatat di dalam sistem |
-| **Deskripsi** | Dosen memilih mata kuliah yang diampunya setelah masa perkuliahan berakhir, memasukkan nilai akhir mahasiswa dalam rentang yang sah, dan menyimpan nilai tersebut. Prasyarat: dosen telah terautentikasi dan merupakan pengampu mata kuliah tersebut |
+| **Deskripsi** | Dosen memilih mata kuliah yang diampunya setelah masa perkuliahan berakhir,, dan menyimpan nilai tersebut. Prasyarat: dosen telah terautentikasi dan merupakan pengampu mata kuliah tersebut |
 | **Kegiatan** | **Respon sistem** |
 | **Skenario Normal** | |
 | 1. Dosen membuka fungsi Input Nilai Mata Kuliah | |
@@ -56,7 +56,7 @@
 | **Skenario Alternative** | |
 | 9. Dosen bukan pengampu mata kuliah yang dipilih (cabang dari langkah 4) | |
 | | 10. Sistem menolak akses input nilai dan menampilkan pesan bahwa dosen bukan pengampu mata kuliah tersebut |
-| 11. Nilai yang dimasukkan berada di luar rentang yang sah atau belum lengkap (cabang dari langkah 6) | |
+| 11. | |
 | | 12. Sistem menolak penyimpanan dan meminta dosen memperbaiki isian nilai hingga berada dalam rentang yang sah |
 | **Skenario Akhir** | Use case selesai jika nilai akhir tersimpan dengan status Belum Dipublikasikan; jika dosen bukan pengampu atau nilai di luar rentang yang sah, tidak ada nilai yang disimpan. |
 
