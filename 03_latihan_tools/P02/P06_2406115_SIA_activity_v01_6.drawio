@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" version="24.7.0">
+  <diagram name="SIA Input Nilai sampai Lihat KHS" id="sia-activity">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool" value="Activity Diagram: SIA Input Nilai Mata Kuliah sampai Lihat KHS (SIA-UC08 &amp; SIA-UC09)" style="swimlane;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=25;horizontalStack=1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1000" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="Dosen" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry y="25" width="220" height="755" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane1">
+          <mxGeometry x="95" y="40" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="Memasukkan nilai mata kuliah (SIA-UC08)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="95" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a_fix" value="Melengkapi nilai mata kuliah yang belum lengkap" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="210" width="180" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" value="Sistem" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry x="220" y="25" width="340" height="755" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Menyimpan nilai dengan status Belum Dipublikasikan" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="60" y="95" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="Nilai sudah lengkap?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="105" y="195" width="130" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="145" y="305" width="50" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="a_prep" value="Menyiapkan publikasi hasil studi" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="70" y="425" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="fk" value="" style="fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane2">
+          <mxGeometry x="30" y="500" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pub" value="Menerbitkan KHS pada portal akademik" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="10" y="535" width="150" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ntf" value="Mengirim pemberitahuan hasil studi kepada mahasiswa" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane2">
+          <mxGeometry x="180" y="535" width="150" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="jn" value="" style="fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane2">
+          <mxGeometry x="30" y="620" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" value="Admin Akademik" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry x="560" y="25" width="220" height="755" as="geometry" />
+        </mxCell>
+        <mxCell id="a_adm" value="Memeriksa dan mengesahkan nilai" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane3">
+          <mxGeometry x="20" y="340" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4" value="Mahasiswa" style="swimlane;html=1;startSize=25;" vertex="1" parent="pool">
+          <mxGeometry x="780" y="25" width="220" height="755" as="geometry" />
+        </mxCell>
+        <mxCell id="a_mhs" value="Melihat KHS (SIA-UC09)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="lane4">
+          <mxGeometry x="20" y="605" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane4">
+          <mxGeometry x="95" y="690" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" source="start" target="a1" parent="lane1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1" source="a1" target="a2" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" source="a2" target="d1" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="[belum lengkap]" edge="1" source="d1" target="a_fix" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" edge="1" source="a_fix" target="m1" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="[lengkap]" edge="1" source="d1" target="m1" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" edge="1" source="m1" target="a_adm" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" edge="1" source="a_adm" target="a_prep" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" edge="1" source="a_prep" target="fk" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" edge="1" source="fk" target="a_pub" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" edge="1" source="fk" target="a_ntf" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e12" edge="1" source="a_pub" target="jn" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e13" edge="1" source="a_ntf" target="jn" parent="lane2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" edge="1" source="jn" target="a_mhs" parent="pool"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e15" edge="1" source="a_mhs" target="end" parent="lane4"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
