@@ -1,6 +1,6 @@
-﻿# Metadata Artefak - P03 LAB (Model Analisis)
+﻿# Metadata Artefak P03 LAB
 - NIM: 2406115
 - Kasus: LAB
 - Versi: v01
-- Status: Draft / Final
-- Ringkasan Artefak:
+- Artefak: Model Analisis
+

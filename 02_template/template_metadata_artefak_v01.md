@@ -1,8 +1,9 @@
-﻿# Template Metadata Artefak
-- Kode Pertemuan: P0X
+﻿# Metadata Artefak
 - NIM: 2406115
-- Kasus: LAB / SIA
-- Versi: v01
-- Status: Draft / Final
-- Ringkasan Perubahan:
-- Catatan Review:
+- Proyek: IFRWP5149_2406115_LabAlat
+- Kode Pertemuan:
+- Kasus:
+- Versi:
+- Status:
+- Ringkasan:
+

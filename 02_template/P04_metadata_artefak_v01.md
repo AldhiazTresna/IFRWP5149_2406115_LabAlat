@@ -1,6 +1,6 @@
-﻿# Metadata Artefak - P04 (Use Case / Analisis)
+﻿# Metadata Artefak P04
 - NIM: 2406115
 - Kasus: LAB / SIA
 - Versi: v01
-- Status: Draft / Final
-- Ringkasan Artefak:
+- Artefak: Use Case dan Analisis
+

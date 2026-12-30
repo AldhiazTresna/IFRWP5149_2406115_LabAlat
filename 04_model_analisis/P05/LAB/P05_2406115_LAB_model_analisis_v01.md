@@ -1,3 +1,5 @@
 ﻿# Model Analisis P05 - LAB
 - NIM: 2406115
-- Status: Placeholder artefak (lengkapi file .drawio / .png / .md sesuai pertemuan).
+- Proyek: IFRWP5149_2406115_LabAlat
+- Kasus: LAB
+- Versi: v01
