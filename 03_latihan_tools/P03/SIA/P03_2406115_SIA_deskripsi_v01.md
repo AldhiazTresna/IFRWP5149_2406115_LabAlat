@@ -1,4 +1,4 @@
-# Use Case Description - Sistem Informasi Akademik (Pertemuan 3)
+﻿# Use Case Description - Sistem Informasi Akademik (Pertemuan 3)
 
 ## 1. SIA-UC01: Ajukan KRS
 | Bagian | Isi |

@@ -3,4 +3,3 @@
 - Kasus: LAB
 - Versi: v01
 - Artefak: Model Analisis
-

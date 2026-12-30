@@ -1,4 +1,4 @@
-# Kebutuhan Tugas Praktik Pertemuan 4: Sistem Informasi Akademik (Layanan Hasil Studi)
+﻿# Kebutuhan Tugas Praktik Pertemuan 4: Sistem Informasi Akademik (Layanan Hasil Studi)
 
 ## Metadata
 - Mata Kuliah: Praktikum Analisis dan Desain Berorientasi Objek (IFRWP5149)

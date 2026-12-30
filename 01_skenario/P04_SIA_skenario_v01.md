@@ -1,4 +1,4 @@
-# Skenario, Katalog Use Case, dan Deskripsi Pertemuan 4: SIA (Layanan Hasil Studi)
+﻿# Skenario, Katalog Use Case, dan Deskripsi Pertemuan 4: SIA (Layanan Hasil Studi)
 
 ## 1. Aktor Umum dan Aktor Khusus
 | Aktor | Kedudukan | Tujuan terhadap Sistem |

@@ -1,4 +1,4 @@
-# Skenario Kasus LAB - Pertemuan 2
+﻿# Skenario Kasus LAB - Pertemuan 2
 
 | ID Kebutuhan | Aktor | Nama Fungsi |
 | :--- | :--- | :--- |

@@ -1,4 +1,4 @@
-# Skenario, Katalog Use Case, dan Deskripsi Pertemuan 4: LAB
+﻿# Skenario, Katalog Use Case, dan Deskripsi Pertemuan 4: LAB
 
 ## 1. Aktor Umum dan Aktor Khusus
 | Aktor | Kedudukan | Tujuan terhadap Sistem |

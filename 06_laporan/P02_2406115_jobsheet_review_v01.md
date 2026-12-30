@@ -1,4 +1,4 @@
-# Review dan Perbaikan Notasi UML - Pertemuan 2
+﻿# Review dan Perbaikan Notasi UML - Pertemuan 2
 Nama: Aldhiaz Tresna Lugina A
 NIM : 2406115
 

@@ -1,4 +1,4 @@
-# Kebutuhan Studi Kasus Pertemuan 4: Sistem Informasi Peminjaman dan Pengembalian Peralatan Laboratorium Kampus
+﻿# Kebutuhan Studi Kasus Pertemuan 4: Sistem Informasi Peminjaman dan Pengembalian Peralatan Laboratorium Kampus
 
 ## Metadata
 - Mata Kuliah: Praktikum Analisis dan Desain Berorientasi Objek (IFRWP5149)

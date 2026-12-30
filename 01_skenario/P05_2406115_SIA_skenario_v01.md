@@ -133,7 +133,6 @@
 | | 6. Sistem menyimpan data mahasiswa baru dan menampilkan konfirmasi berhasil |
 | **Skenario Alternative** | |
 | 7. Data tidak lengkap atau NIM sudah terdaftar (cabang dari langkah 4) | |
-| | 8. Sistem menolak penyimpanan dan meminta Admin Akademik melengkapi atau memperbaiki data |
 | **Skenario Akhir** | Use case selesai jika data mahasiswa baru tersimpan; jika data tidak lengkap atau NIM sudah terdaftar, data tidak tersimpan. |
 
 **Keterangan:** Use case khusus dari `SIA-UC10 Kelola Data Mahasiswa`. Perilaku pembeda: data mahasiswa baru tersimpan. Langkah bersama mengikuti Tabel skenario `SIA-UC10`.

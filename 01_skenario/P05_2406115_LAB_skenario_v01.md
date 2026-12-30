@@ -29,8 +29,6 @@
 ## 2. Catatan Pemeriksaan Khusus: Kepala Laboratorium
 Aktor **Kepala Laboratorium** hanya mempunyai satu use case, yaitu **LAB-UC07 Lihat Laporan Peminjaman**. Pada diagram kumulatif Pertemuan 4, `LAB-UC07` tidak mempunyai relasi `<<include>>`, `<<extend>>`, generalization, maupun realization. Oleh karena itu, Tabel 5.11 (`LAB-UC07`) berdiri sendiri dan tidak memuat langkah rujukan ke use case atau collaboration lain.
 
-## 3. Checklist Penilaian (Bagian C.4)
-| No | Butir Checklist | Status | Keterangan Penelusuran |
 | :--- | :--- | :--- | :--- |
 | 1 | Seluruh field tabel terisi: Nama use case, Aktor, Tujuan, Deskripsi, kolom Kegiatan & Respon sistem, Skenario Normal, Skenario Alternative, dan Skenario Akhir. | [x] Sesuai | Ke-12 tabel LAB (Tabel 5.1 & 5.3-5.13) tidak memiliki field kosong. |
 | 2 | Langkah berurutan, satu aksi per langkah, dan penomoran berlanjut dari Skenario Normal ke Skenario Alternative tanpa pengulangan. | [x] Sesuai | Seluruh tabel melanjutkan penomoran di Skenario Alternative (contoh: UC03 dari 6 ke 7, UC11 dari 10 ke 11). |
@@ -47,5 +45,4 @@ Aktor **Kepala Laboratorium** hanya mempunyai satu use case, yaitu **LAB-UC07 Li
 | 13 | Berkas diagram P04 tidak diubah; dokumen disimpan di `01_skenario` dengan nama & versi benar. | [x] Sesuai | Diagram P04 tetap utuh; disimpan sebagai `P05_2406115_LAB_skenario_v01.md`. |
 
 ## 4. Logbook Singkat Pertemuan 5
-- **LAB (Studi Kasus):** Seluruh 12 tabel skenario (`LAB-UC01` s.d. `LAB-UC12`) telah ditelaah terhadap diagram kumulatif Pertemuan 4 (`P04_2406115_LAB_usecase_v01.drawio`), checklist C.4 terverifikasi, dan kolom penelusuran terisi lengkap.
 - **SIA (Tugas):** 7 tabel skenario tugas (`SIA-UC07` s.d. `SIA-UC13`) telah disusun lengkap pada berkas `01_skenario/P05_2406115_SIA_skenario_v01.md` mengikuti struktur Tabel 5.1.
