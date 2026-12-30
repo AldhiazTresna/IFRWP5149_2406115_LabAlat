@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="p10-sia-final" name="SIA Final">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="P10 SIA Deployment Diagram Final v01 (NIM 2406115)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="760" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="n_user" value="&lt;b&gt;&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Perangkat Pengguna" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#dbeafe;strokeColor=#1e3a8a;verticalAlign=top;spacingTop=16;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="270" height="500" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_ui" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Hasil Studi&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#92400e;" vertex="1" parent="1">
+          <mxGeometry x="60" y="160" width="195" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_ui" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Sistem Hasil Studi&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#166534;" vertex="1" parent="1">
+          <mxGeometry x="60" y="310" width="195" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_man_ui" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_ui" target="comp_ui">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_dep_ui" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;strokeColor=#1e3a8a;exitX=0;exitY=0.5;" edge="1" parent="1" source="art_ui">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="200" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n_app" value="&lt;b&gt;Server Aplikasi&lt;/b&gt;&lt;br&gt;&lt;i&gt;(keputusan desain)&lt;/i&gt;" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#e0e7ff;strokeColor=#1e3a8a;verticalAlign=top;spacingTop=16;" vertex="1" parent="1">
+          <mxGeometry x="420" y="65" width="410" height="600" as="geometry"/>
+        </mxCell>
+        <mxCell id="exec_env" value="&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Lingkungan Eksekusi Aplikasi" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#475569;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="445" y="125" width="350" height="515" as="geometry"/>
+        </mxCell>
+        <mxCell id="art_mhs" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Layanan Mahasiswa&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#92400e;" vertex="1" parent="1">
+          <mxGeometry x="520" y="185" width="205" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_mhs" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#166534;" vertex="1" parent="1">
+          <mxGeometry x="520" y="310" width="205" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_man_mhs" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_mhs" target="comp_mhs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_dep_mhs" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;strokeColor=#1e3a8a;exitX=0;exitY=0.5;" edge="1" parent="1" source="art_mhs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="223" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="art_nilai" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Layanan Nilai Mata Kuliah&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#92400e;" vertex="1" parent="1">
+          <mxGeometry x="520" y="425" width="205" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp_nilai" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai Mata Kuliah&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#166534;" vertex="1" parent="1">
+          <mxGeometry x="520" y="550" width="205" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_man_nilai" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="art_nilai" target="comp_nilai">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_dep_nilai" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" style="endArrow=open;dashed=1;html=1;strokeColor=#1e3a8a;exitX=0;exitY=0.5;" edge="1" parent="1" source="art_nilai">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="463" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comm_sia" value="jalur komunikasi" style="endArrow=none;html=1;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="345" as="sourcePoint"/>
+            <mxPoint x="420" y="345" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
